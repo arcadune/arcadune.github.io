@@ -3,18 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arcadune: retro game emulator for Android</title>
-<meta name="description" content="Arcadune is a free, open-source retro game emulator for Android. A controller made for every console, 25 systems, cheats, rewind, backups and more.">
+<title>Arcadune: free retro game emulator for Android</title>
+<meta name="description" content="Arcadune is a free, open-source retro game emulator for Android. Over 35 systems from Atari to Dreamcast and 3DS, a controller for every console, RetroAchievements, cheats, rewind and backups.">
+<link rel="canonical" href="https://arcadune.github.io/">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="Arcadune: retro game emulator for Android">
-<meta property="og:description" content="Free and open source. A controller made for every console, from NES to Nintendo 3DS.">
-<meta property="og:image" content="https://arcadune.github.io/img/nintendo-ds.jpg">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Arcadune">
+<meta property="og:url" content="https://arcadune.github.io/">
+<meta property="og:title" content="Arcadune: free retro game emulator for Android">
+<meta property="og:description" content="Free and open source. Over 35 systems, a controller made for every console, RetroAchievements, cheats and rewind.">
+<meta property="og:image" content="https://arcadune.github.io/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arcadune running Nintendo 64 and Nintendo DS games with their own controllers">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Arcadune: free retro game emulator for Android">
+<meta name="twitter:description" content="Free and open source. Over 35 systems, a controller made for every console.">
+<meta name="twitter:image" content="https://arcadune.github.io/img/og-image.jpg">
 <link rel="icon" href="img/favicon.png" type="image/png">
 <link rel="preload" as="image" href="img/library.webp" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Arcadune",
+  "description": "A free, open-source retro game emulator for Android with over 35 systems, a controller made for every console, RetroAchievements, cheats, rewind and save backups.",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Android 6.0 or newer",
+  "url": "https://arcadune.github.io/",
+  "downloadUrl": "https://github.com/shahrukhmaniyar/Arcadune/releases/latest",
+  "image": "https://arcadune.github.io/img/og-image.jpg",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
 </head>
 <body>
 
@@ -39,7 +65,7 @@
       <p class="lead">Every console gets its own controller. Your games, saves and settings stay on your phone.</p>
       <div class="buttons">
         <a class="btn primary" href="https://github.com/shahrukhmaniyar/Arcadune/releases/latest/download/Arcadune.apk">Download for Android<small>Standard · about 13 MB</small></a>
-        <a class="btn ghost" href="https://github.com/shahrukhmaniyar/Arcadune/releases/latest/download/Arcadune-full.apk">Full version<small>Works offline · about 105 MB</small></a>
+        <a class="btn ghost" href="https://github.com/shahrukhmaniyar/Arcadune/releases/latest/download/Arcadune-full.apk">Full version<small>Works offline · about 124 MB</small></a>
       </div>
       <p class="note">Android 6.0 or newer · <a href="https://github.com/shahrukhmaniyar/Arcadune/releases">All versions</a></p>
     </div>
@@ -61,29 +87,33 @@
       <h2 class="reveal">Everything you need to play</h2>
       <p class="sub reveal">Arcadune is a fork of Lemuroid, with a lot added on top.</p>
       <div class="bento">
-        <div class="tile wide reveal"><h3>A controller for every console</h3><p>PlayStation, N64, DS, 3DS, SNES, Game Boy, Sega and the rest each have their own look. Prefer something plain? There is a Minimal one too.</p></div>
-        <div class="tile reveal"><h3>Make it yours</h3><p>Move and resize every button, set the opacity, and reset any time. Upright and sideways are saved separately.</p></div>
+        <div class="tile wide reveal"><h3>A controller for every console</h3><p>PlayStation, N64, DS, 3DS, SNES, Game Boy, Sega, Dreamcast and the rest each have their own look, in the console's own colours. Prefer something plain? There is a Minimal one too.</p></div>
+        <div class="tile reveal"><h3>Make it yours</h3><p>Move and resize every button and screen, set the opacity, and reset any time. Upright and sideways are saved separately.</p></div>
+        <div class="tile reveal"><h3>RetroAchievements</h3><p>Sign in once and earn trophies across NES, SNES, Game Boy, N64, PlayStation, Dreamcast and many more. Optional, and off until you turn it on.</p></div>
         <div class="tile reveal"><h3>Nintendo DS and 3DS</h3><p>A big main screen with the other beside it, a Swap button, and a touch screen that works while buttons are held.</p></div>
-        <div class="tile reveal"><h3>Rewind, cheats, save states</h3><p>Rewind up to 30 seconds. Find cheats online or type your own. Quick save and load.</p></div>
-        <div class="tile reveal"><h3>Covers that just appear</h3><p>Artwork is fetched for you. Search for a better one, or fix every missing cover in one place.</p></div>
-        <div class="tile reveal"><h3>Back up your saves</h3><p>Save everything to one file you can keep on Google Drive or move to a new phone.</p></div>
-        <div class="tile reveal"><h3>Updates inside the app</h3><p>Arcadune tells you when a new version is out and installs it from Settings.</p></div>
-        <div class="tile reveal"><h3>Gamepads and TV</h3><p>Bluetooth and USB controllers, local multiplayer, tilt input and Android TV support.</p></div>
+        <div class="tile reveal"><h3>Rewind, fast-forward, cheats</h3><p>Rewind up to 30 seconds, fast-forward up to 8X, and find cheats online or type your own. Quick save and load, restored automatically.</p></div>
+        <div class="tile reveal"><h3>Saves and backups</h3><p>See what your saves use, export them, and back everything up to one file you can keep on Google Drive or move to a new phone.</p></div>
+        <div class="tile reveal"><h3>Light guns and gamepads</h3><p>NES Zapper, Super Scope and Light Phaser games work by tapping the picture. Bluetooth and USB gamepads, local multiplayer and Android TV work too.</p></div>
+        <div class="tile reveal"><h3>Covers, engines, updates</h3><p>Artwork is fetched for you. Switch a console to another emulator engine in Settings, and install new versions of Arcadune from inside the app.</p></div>
       </div>
     </div>
   </section>
 
   <section id="systems" class="alt">
     <div class="wrap">
-      <h2 class="reveal">25 systems</h2>
-      <p class="sub reveal">Atari to the Nintendo 3DS.</p>
+      <h2 class="reveal">Over 35 systems</h2>
+      <p class="sub reveal">From Atari to Dreamcast and the Nintendo 3DS.</p>
       <ul class="chips reveal">
-        <li>Atari 2600</li><li>Atari 7800</li><li>Atari Lynx</li><li>NES</li><li>Super Nintendo</li>
-        <li>Game Boy</li><li>Game Boy Color</li><li>Game Boy Advance</li><li>Nintendo 64</li>
-        <li>Nintendo DS</li><li>Nintendo 3DS</li><li>Sega Genesis</li><li>Sega CD</li>
-        <li>Master System</li><li>Game Gear</li><li>PlayStation</li><li>PSP</li>
-        <li>PC Engine</li><li>Neo Geo Pocket</li><li>Neo Geo Pocket Color</li><li>WonderSwan</li>
-        <li>WonderSwan Color</li><li>Arcade (FBNeo)</li><li>Arcade (MAME 2003-Plus)</li><li>DOS</li>
+        <li>Atari 2600</li><li>Atari 5200</li><li>Atari 7800</li><li>Atari 8-bit</li><li>Atari Lynx</li>
+        <li>NES</li><li>Super Nintendo</li><li>Nintendo 64</li>
+        <li>Game Boy</li><li>Game Boy Color</li><li>Game Boy Advance</li>
+        <li>Nintendo DS</li><li>Nintendo 3DS</li>
+        <li>PlayStation</li><li>PSP</li>
+        <li>SG-1000</li><li>Master System</li><li>Game Gear</li><li>Genesis</li><li>Sega CD</li><li>Sega 32X</li><li>Saturn</li><li>Dreamcast</li>
+        <li>PC Engine</li><li>3DO</li>
+        <li>Neo Geo Pocket</li><li>Neo Geo Pocket Color</li><li>WonderSwan</li><li>WonderSwan Color</li>
+        <li>ColecoVision</li><li>Commodore 64</li><li>Apple II</li><li>MSX</li>
+        <li>Arcade (FBNeo)</li><li>Arcade (MAME 2003-Plus)</li><li>DOS</li>
       </ul>
       <p class="fine">Nintendo 3DS needs a 64-bit phone.</p>
     </div>
@@ -94,7 +124,7 @@
       <h2 class="reveal">Install in a minute</h2>
       <p class="sub reveal">Arcadune is not on Google Play, so you install the APK yourself.</p>
       <ol class="steps reveal">
-        <li><strong>Download the APK</strong> with one of the buttons above, on your phone. The standard version fetches each console's emulator engine the first time you play it, so it needs internet at first. The full version has every engine built in.</li>
+        <li><strong>Download the APK</strong> with one of the buttons above, on your phone. The standard version fetches each console's emulator engine the first time you play it, so it needs internet at first. The full version has every default engine built in.</li>
         <li><strong>Open the file.</strong> When Android asks, allow installs from your browser or file manager.</li>
         <li><strong>Add your games.</strong> Open Arcadune, pick the folder where your ROMs are, and the library fills itself in.</li>
       </ol>
@@ -108,6 +138,7 @@
       <details><summary>Does it come with games?</summary><p>No. Arcadune includes no games or BIOS files. Use games you own, backed up from your own cartridges and discs.</p></details>
       <details><summary>Is it free?</summary><p>Yes, free and open source under the GPL-3.0 licence. The code is on GitHub.</p></details>
       <details><summary>Which version should I pick?</summary><p>The standard one is small and downloads engines as you need them. Choose the full version if you want it to work with no internet at all. They are the same app, so you can switch without losing your library.</p></details>
+      <details><summary>Does it support RetroAchievements?</summary><p>Yes. Sign in under Settings, RetroAchievements. It is optional, and your sign-in is stored encrypted on your phone. The <a href="privacy.html">privacy policy</a> explains what is sent.</p></details>
       <details><summary>Does it update itself?</summary><p>Yes. Arcadune checks for new versions and installs them from Settings, Updates.</p></details>
       <details><summary>Something is broken. Where do I report it?</summary><p>Open an issue on <a href="https://github.com/shahrukhmaniyar/Arcadune/issues">GitHub</a>. Say which console and game, and what happened.</p></details>
     </div>
