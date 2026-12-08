@@ -46,6 +46,7 @@
     <li>Your game library, saves, save states, cheats, controller layouts and settings.</li>
     <li>The covers it downloads, kept in the app's own storage.</li>
     <li>The list of your games is built by reading the folder you choose. Arcadune does not upload it anywhere.</li>
+    <li>If you use RetroAchievements, the session token it gives you, stored encrypted with the Android Keystore. Signing out in Settings deletes it. If an unlock happens while you are offline, a small record of it (your username, the game's code, the achievement and the time, never your token or password) waits on the phone until it can be sent.</li>
   </ul>
 
   <h2>When the app uses the internet</h2>
@@ -56,7 +57,7 @@
     <li><strong>Fetch covers</strong> from the libretro-thumbnails project, hosted on thumbnails.libretro.com and GitHub. The request contains the game's name, so the artwork can be found.</li>
     <li><strong>Find cheats</strong>, only when you open the Cheats screen, from the libretro-database project on GitHub. The request contains the game's name.</li>
     <li><strong>Search for a cover</strong>, only when you use the "search artwork online" option. This opens Google Images in a built-in browser window with the text in the search box, which you can edit. That page is run by Google, and Google's own privacy policy applies to it.</li>
-    <li><strong>Android TV only:</strong> the home-screen channel can request a plain coloured placeholder image from fakeimg.pl for a game without a cover. The request contains up to three capital letters of the game's name and a colour.</li>
+    <li><strong>RetroAchievements, only if you sign in and turn it on:</strong> the app talks to retroachievements.org. Signing in sends your username and password once, over HTTPS, in exchange for a session token. The password is never saved. While you play with achievements on, the app sends that site the game's identifying code (a hash of the game file), your unlocks, leaderboard scores and a "currently playing" signal, plus a user-agent line with the app, Android and emulator versions. It also loads badge and profile pictures from media.retroachievements.org. The site is run by RetroAchievements, and <a href="https://docs.retroachievements.org/general/privacy-policy.html">its privacy policy</a> applies to what it receives.</li>
   </ul>
   <p>Like any website or server, GitHub, libretro and Google can see your IP address and basic device details when your phone connects to them. Arcadune does not send them anything else, and does not send any identifier of its own.</p>
 
@@ -70,7 +71,12 @@
   </ul>
 
   <h2>Backups</h2>
-  <p>The backup feature writes your saves to a file that you pick the location of. If you save it to Google Drive or send it to another phone, that is your choice, and that service's own policy applies.</p>
+  <p>The backup feature writes your saves to a file that you pick the location of. If you save it to Google Drive or send it to another phone, that is your choice, and that service's own policy applies. The downloads on this site contain no Google Play services and no built-in Google Drive sync.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Everything Arcadune keeps lives on your phone. Clearing the app's storage in Android settings, or uninstalling it, deletes your library, saves, cached covers and engines, and any sign-in token. Data already sent to RetroAchievements is kept by that site, and you manage it from your account there. Arcadune runs no servers of its own.</p>
+
+  <p>The full text of this policy is also in the app's repository as <a href="https://github.com/shahrukhmaniyar/Arcadune/blob/master/PRIVACY.md">PRIVACY.md</a>.</p>
 
   <h2>Children</h2>
   <p>Arcadune collects no personal information from anyone, children included.</p>
