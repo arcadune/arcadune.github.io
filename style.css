@@ -9,8 +9,21 @@
   --glow: rgba(99, 102, 241, .16);
   color-scheme: light dark;
 }
+/* Dark: by the visitor's choice, or by their device when they have not chosen */
+:root[data-theme="dark"] {
+  --bg: #0b0d12;
+  --card: #12151c;
+  --line: #232834;
+  --text: #f2f4f8;
+  --muted: #98a1b3;
+  --accent: #7c93ff;
+  --accent2: #b190ff;
+  --glow: rgba(124, 147, 255, .18);
+  color-scheme: dark;
+}
+:root[data-theme="light"] { color-scheme: light; }
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme]) {
     --bg: #0b0d12;
     --card: #12151c;
     --line: #232834;
@@ -50,6 +63,19 @@ header.top .wrap { display: flex; align-items: center; gap: 16px; height: 60px; 
 header.top nav { margin-left: auto; display: flex; gap: 22px; }
 header.top nav a { color: var(--muted); text-decoration: none; font-size: 15px; transition: color .15s; }
 header.top nav a:hover { color: var(--text); }
+
+.theme-toggle {
+  width: 38px; height: 38px; flex: none; border-radius: 999px;
+  display: grid; place-items: center; padding: 0; cursor: pointer;
+  border: 1px solid var(--line); background: transparent; color: var(--text);
+  transition: border-color .15s, background .15s;
+}
+.theme-toggle[hidden] { display: none; }
+.theme-toggle:hover { border-color: var(--text); }
+.theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.theme-toggle svg { width: 18px; height: 18px; }
+:root[data-theme="dark"] .theme-toggle .moon,
+:root[data-theme="light"] .theme-toggle .sun { display: none; }
 
 /* Hero */
 .hero {
