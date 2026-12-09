@@ -180,7 +180,7 @@ ol.steps .num {
 }
 ol.steps h3 { margin: 0 0 8px; font-size: 20px; letter-spacing: -.015em; }
 ol.steps p { margin: 0; color: var(--muted); font-size: 15.5px; }
-.install-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.install-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 32px; }
 
 /* Questions: heading and a help card on the left, answers on the right */
 .faq-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: start; }
