@@ -65,7 +65,7 @@ header.top nav a:hover { color: var(--text); }
   color: var(--muted); font-size: 13.5px; font-weight: 550;
 }
 h1 {
-  margin: 0 auto 20px; max-width: 16ch;
+  margin: 0 auto 20px; max-width: 18ch;
   font-size: clamp(42px, 8.4vw, 80px); line-height: 1.01; letter-spacing: -.04em; font-weight: 780;
 }
 h1 span {
