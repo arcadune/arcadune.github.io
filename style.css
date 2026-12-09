@@ -186,12 +186,15 @@ details {
 details:hover, details[open] { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
 summary { cursor: pointer; font-weight: 620; font-size: 17px; padding: 20px 0; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 summary::-webkit-details-marker { display: none; }
+/* The plus is drawn with two bars, not a text character, so it is centred exactly */
 summary::after {
-  content: "+"; flex: none; width: 30px; height: 30px; border-radius: 50%;
-  display: grid; place-items: center; background: var(--card); color: var(--muted);
-  font-size: 20px; line-height: 1; transition: transform .2s, background .2s, color .2s;
+  content: ""; flex: none; width: 32px; height: 32px; border-radius: 50%;
+  background-color: var(--card); color: var(--muted);
+  background-image: linear-gradient(currentColor, currentColor), linear-gradient(currentColor, currentColor);
+  background-size: 12px 2px, 2px 12px; background-position: center; background-repeat: no-repeat;
+  transition: transform .25s ease, background-color .2s, color .2s;
 }
-details[open] summary::after { transform: rotate(45deg); background: var(--accent); color: #fff; }
+details[open] summary::after { transform: rotate(45deg); background-color: var(--accent); color: #fff; }
 summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 8px; }
 details p { margin: 0 0 22px; color: var(--muted); }
 
